@@ -1,0 +1,13 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+a {
+  color: lightblue;
+}
+
+video {
+  width: 100%;
+}
