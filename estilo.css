@@ -63,3 +63,13 @@ color: white
   font-size: 14px;
   margin: 0;
 }
+
+.cartao:hover {
+  opacity: 0.8;
+}
+
+video {
+  max-width: 900px;
+  display: block;
+  margin: 20px auto;
+}
