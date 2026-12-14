@@ -50,6 +50,7 @@ color: white
   background: #1d4e89;
   border-radius: 12px;
   font-size: 40px;
+    object-fit: cover;
 }
 
 .cartao h2 {
